@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Menu</title>
+
+    <style>
+        * {
+            box-shadow: #e89bce;
+        }
+
+
+        body {
+            background-image: url("download.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: Georgia, serif;
+            color: #54352a;
+            margin: 0;
+        }
+
+        header {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 15px;
+            text-align: center;
+            border-bottom: 4px dashed #e89bb5;
+        }
+
+        header h1:first-child {
+            font-size: 55px;
+            margin: 5px;
+        }
+
+        header h1:last-child {
+            font-size: 40px;
+            color: #a83262;
+            text-shadow: 2px 2px 3px pink;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        table {
+            margin: 40px auto;
+            border-spacing: 35px 0;
+        }
+
+        td {
+            vertical-align: top;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 3px dashed #e89bb5;
+            border-radius: 20px;
+            padding: 20px 35px;
+            box-shadow: 4px 5px 12px #795548;
+            transition: transform 0.3s;
+        }
+
+        td:first-child:hover {
+            transform: rotate(-2deg) scale(1.03);
+        }
+
+        td:last-child:hover {
+            transform: rotate(2deg) scale(1.03);
+        }
+
+        h2 {
+            color: #c04b78;
+            text-align: center;
+            font-size: 27px;
+            text-decoration: underline;
+            text-decoration-style: wavy;
+            text-underline-offset: 6px;
+        }
+
+        li {
+            padding: 5px;
+            font-size: 17px;
+            transition: color 0.2s;
+        }
+
+        li:nth-child(odd) {
+            background-color: #fff0f5;
+        }
+
+        li:nth-child(even) {
+            background-color: #ffe4ec;
+        }
+
+        li:hover {
+            color: #d63384;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        li::marker {
+            color: #d65b87;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #d94f83;
+            color: white;
+            border: 3px solid white;
+            border-radius: 30px;
+            padding: 15px 35px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 3px 4px 8px #795548;
+            transition: 0.3s;
+            margin-bottom: 30px;
+        }
+
+        button:hover {
+            background-color: #a83262;
+            transform: scale(1.1) rotate(-2deg);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <header>
+            <h1>🍦</h1>
+            <h1>Ice Cream Menu</h1>
+        </header>
+    </center>
+
+    <table>
+        <tr>
+            <td>
+                <main>
+                    <h2>Flavours:</h2>
+                    <ol>
+                        <li>Strawberry</li>
+                        <li>Chocolate</li>
+                        <li>Cotton Candy</li>
+                        <li>Mint</li>
+                        <li>Vanilla</li>
+                        <li>Blueberry</li>
+                        <li>Mango</li>
+                        <li>Pistachio</li>
+                        <li>Bubblegum</li>
+                        <li>Cookie Dough</li>
+                        <li>Rocky Road</li>
+                        <li>Cookies and Cream</li>
+                        <li>Raspberry</li>
+                        <li>Peanut Butter</li>
+                        <li>Banana</li>
+                        <li>Black Cherry</li>
+                        <li>Salted Caramel</li>
+                        <li>Birthday Cake</li>
+                        <li>White Chocolate</li>
+                    </ol>
+                </main>
+            </td>
+
+            <td>
+                <aside>
+                    <h2>Toppings:</h2>
+                    <ol>
+                        <li>Chocolate Chips</li>
+                        <li>Rainbow Sprinkles</li>
+                        <li>Crushed Oreos</li>
+                        <li>Marshmallows</li>
+                        <li>Chocolate Sauce</li>
+                        <li>Caramel Sauce</li>
+                        <li>Strawberry Syrup</li>
+                        <li>Whipped Cream</li>
+                        <li>Chopped Nuts</li>
+                        <li>Crushed Waffles</li>
+                        <li>Gummy Bears</li>
+                        <li>Fresh Strawberries</li>
+                        <li>Cherries</li>
+                        <li>Cookie Crumbs</li>
+                        <li>Mini M&Ms</li>
+                        <li>Marshmallow Fluff</li>
+                        <li>Brownie Pieces</li>
+                        <li>White Chocolate Sauce</li>
+                        <li>Crushed Pretzels</li>
+                    </ol>
+                </aside>
+            </td>
+        </tr>
+    </table>
+
+    <center>
+        <button>Ready to order</button>
+    </center>
+</body>
+
+</html>
+```

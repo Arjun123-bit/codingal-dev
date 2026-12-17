@@ -1,0 +1,50 @@
+
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.right {
+    text-align: right;
+}
+
+legend {
+    color: gray;
+}
+
+#Abu {
+    background-image: linear-gradient(to right, purple, red);
+    color: white;
+    
+}
+#Today {
+    background-color:blue ;
+
+}
+
+
+body{
+    background-image:linear-gradient(to bottom, blue, white  )  ;
+}
+
+table {
+    animation: clean 4s infinite alternate;
+}
+
+@keyframes clean {
+    0% {
+        background-color: aqua;
+    }
+
+    50% {
+        background-color: greenyellow;
+    }
+
+    100% {
+       background-color: whitesmoke;
+    }

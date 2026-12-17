@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>My Superhero Card</title>
+
+    <style>
+        /* Typography - background, font and text colour */
+
+        body {
+
+            background-color: gray;
+
+            color: white;
+
+            font-family: Arial, sans-serif;
+
+        }
+
+        /* Typography and Text Shadow - superhero name */
+
+        .hero-name {
+
+            font-size: 60px;
+
+            font-weight: bold;
+
+            color: yellow;
+
+            text-shadow: 3px 3px orange;
+
+        }
+
+        /* Typography and Text Transform - tagline */
+
+        .tagline {
+
+            font-style: italic;
+
+            color: lightblue;
+
+            text-transform: capitalize;
+
+        }
+
+        /* Text Transform and Text Decoration - headings */
+
+        .label {
+
+            text-transform: uppercase;
+
+            text-decoration: underline;
+
+            color: coral;
+
+        }
+
+        /* Typography - superpowers */
+
+        .power {
+
+            font-weight: bold;
+
+            color: lightgreen;
+
+        }
+
+        /* Text Decoration - weaknesses */
+
+        .weakness {
+
+            text-decoration: line-through;
+
+            color: rgb(128, 128, 128);
+
+        }
+
+        /* Transform - rotate the superhero badge */
+
+        .badge {
+
+            display: inline-block;
+
+            font-size: 28px;
+
+            font-weight: bold;
+
+            color: gold;
+
+            transform: rotate(15deg);
+
+        }
+
+        /* Typography - footer text */
+
+        .made-by {
+
+            color: coral;
+
+            font-style: italic;
+
+        }
+
+        #badge {
+            background-image: linear-gradient(to right, red, orange);
+        }
+    </style>
+
+</head>
+
+<body>
+    <fieldset>
+
+        <h1 class="hero-name">satoru gojo</h1>
+
+        <p class="tagline">the most powerful sourcerer in the world</p>
+
+        <h2 class="label">super powers</h2>
+
+        <p class="power">Has the power to use a technique called hollow purple, destroying everything in its path</p>
+
+        <p class="power">Almost killed and exhausted sakuna in their final fight</p>
+
+        <h2 class="label">weaknesses</h2>
+
+        <p class="weakness">His own arogance</p>
+
+        <p class="weakness">Sakuna and Toji and kenjaku....</p>
+
+        <fieldset id="badge" style="width: 40px;">
+            <p class="badge">Special grade</p>
+        </fieldset>
+        <p class="made-by">Created by Arjun</p>
+    </fieldset>
+</body>
+
+</html>

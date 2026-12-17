@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Food Heaven</title>
+
+    <style>
+        .menu-card {
+    transform: rotate(-1deg);
+}
+
+.restaurant-name {
+    transform: rotate(-2deg);
+}
+
+.tagline {
+    transform: rotate(1deg);
+}
+
+.menu-section:nth-of-type(1) {
+    transform: rotate(1deg);
+}
+
+.menu-section:nth-of-type(2) {
+    transform: rotate(-1deg);
+}
+
+.menu-section:nth-of-type(3) {
+    transform: rotate(1.5deg);
+}
+
+.special-offer {
+    transform: rotate(-3deg);
+}
+
+.footer {
+    transform: rotate(1deg);
+}
+
+
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #fff3df;
+            color: #402719;
+        }
+
+        .menu-card {
+            width: 600px;
+            margin: 40px auto;
+            padding: 25px;
+            border: 4px double #a65b32;
+            border-radius: 20px;
+            background-color: #fffaf0;
+            box-shadow: 0 0 20px #c99b70;
+        }
+
+        .restaurant-name {
+            font-size: 42px;
+            color: #a52a2a;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 3px #e8c7a3;
+        }
+
+        .tagline {
+            font-size: 18px;
+            font-style: italic;
+            color: #92613a;
+            text-align: center;
+        }
+
+        .menu-section {
+            padding: 15px;
+            margin: 20px 0;
+            border: 2px dashed #d4a373;
+            border-radius: 12px;
+            background-color: #fff5e6;
+        }
+
+        .section-title {
+            font-size: 27px;
+            color: #a52a2a;
+            text-decoration: underline;
+        }
+
+        .dish-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #6b3e26;
+            text-transform: capitalize;
+        }
+
+        .dish-name:hover {
+            color: #d2691e;
+            transform: translateX(8px);
+        }
+
+        .dish-description {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #725c4b;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #228b22;
+            text-align: right;
+        }
+
+        .special-offer {
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            background-color: #a52a2a;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px #c99b70;
+        }
+
+        .footer {
+            text-align: center;
+            font-style: italic;
+            color: #92613a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu-card">
+
+        <h1 class="restaurant-name">The Food Heaven</h1>
+
+        <p class="tagline">Where every bite feels like paradise!</p>
+
+        <div class="menu-section">
+            <h2 class="section-title">🥗 Starters</h2>
+
+            <p class="dish-name">Golden Cheese Balls</p>
+            <p class="dish-description">
+                Crispy golden balls filled with melted cheese and herbs.
+            </p>
+            <p class="price">AED 18</p>
+
+            <p class="dish-name">Crispy Potato Wedges</p>
+            <p class="dish-description">
+                Fresh potatoes seasoned with special spices and served hot.
+            </p>
+            <p class="price">AED 15</p>
+        </div>
+
+        <div class="menu-section">
+            <h2 class="section-title">🍕 Main Course</h2>
+
+            <p class="dish-name">Heavenly Cheese Pizza</p>
+            <p class="dish-description">
+                A delicious pizza topped with mozzarella, fresh vegetables and secret sauce.
+            </p>
+            <p class="price">AED 35</p>
+
+            <p class="dish-name">Creamy Alfredo Pasta</p>
+            <p class="dish-description">
+                Smooth creamy pasta with garlic, cheese and Italian herbs.
+            </p>
+            <p class="price">AED 30</p>
+        </div>
+
+        <div class="menu-section">
+            <h2 class="section-title">🍰 Desserts</h2>
+
+            <p class="dish-name">Chocolate Lava Cake</p>
+            <p class="dish-description">
+                Warm chocolate cake with a rich, gooey chocolate centre.
+            </p>
+            <p class="price">AED 20</p>
+
+            <p class="dish-name">Strawberry Cheesecake</p>
+            <p class="dish-description">
+                Creamy cheesecake topped with sweet strawberry sauce.
+            </p>
+            <p class="price">AED 22</p>
+        </div>
+
+        <p class="special-offer">
+            ⭐ SPECIAL OFFER: 15% OFF! ⭐
+        </p>
+
+        <p class="footer">
+            Thank you for visiting The Food Heaven!
+        </p>
+
+    </div>
+
+</body>
+
+</html>
+```

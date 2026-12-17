@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather.com</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <fieldset>
+        <table width="100%" border="0">
+            <tr>
+                <!-- Left Side: Logo only -->
+                <td class="left">
+                    <h2 style="font-family: cursive;" id="logo">Weather.com</h2>
+                </td>
+
+                <!-- Right Side: Search & Nav grouped together so they can slide right -->
+                <td class="right">
+                    <input type="text" placeholder="Country or region" class="right">
+                    <button class="right">🔍</button>
+
+                    <nav class="right">
+                        <h3><a href="#Abu">Abu Dhabi</a></h3>
+                        <h3><a href="#Today">Today by hour</a></h3>
+                        <h3><a href="#Next">Next 5 days</a></h3>
+                        <h3><a href="#More">More details</a></h3>
+                    </nav>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <!-- Abu Dhabi Main Weather Section -->
+    <fieldset id="Abu">
+        <legend class="center">Abu Dhabi's Weather</legend>
+        <table width="100%" border="0" class="center">
+            <tr>
+                <td class="center">
+                    <h3 class="center">Abu Dhabi</h3>
+                </td>
+            </tr>
+            <tr>
+                <td class="center">
+                    <!-- Weather badge centered inside the screen -->
+                    <table border="5" align="center" class="center">
+                        <tr>
+                            <td class="center">24 C</td>
+                            <td class="center">Partly cloudy</td>
+                        </tr>
+                        <tr>
+                            <td class="center">feels like 25 C</td>
+                            <td class="center">high 27 C</td>
+                            <td class="center">low 19 C</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <!-- Today by Hour Section -->
+    <fieldset id="Today">
+        <legend class="left">Today by Hour</legend>
+        <table border="5" width="100%" class="center">
+            <tr>
+                <td class="center">Now</td>
+                <td class="center">11am</td>
+                <td class="center">12pm</td>
+                <td class="center">1pm</td>
+            </tr>
+            <tr>
+                <td class="center">24 C</td>
+                <td class="center">25 C</td>
+                <td class="center">26 C</td>
+                <td class="center">27 C</td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <!-- Next 5 Days Section -->
+    <fieldset id="Next">
+        <legend class="left">Next 5 Days</legend>
+        <table border="1" cellpadding="8" cellspacing="0" width="100%" class="center">
+            <thead>
+                <tr>
+                    <th class="left">Day</th>
+                    <th class="center">Weather</th>
+                    <th class="right">High</th>
+                    <th class="right">Low</th>
+                    <th class="center">Humidity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="left"><strong>Monday</strong></td>
+                    <td class="center">☀️ Sunny</td>
+                    <td class="right">25°C</td>
+                    <td class="right">18°C</td>
+                    <td class="center">60%</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Tuesday</strong></td>
+                    <td class="center">☀️ Sunny</td>
+                    <td class="right">26°C</td>
+                    <td class="right">18°C</td>
+                    <td class="center">65%</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Wednesday</strong></td>
+                    <td class="center">☁️ Mostly Cloudy</td>
+                    <td class="right">27°C</td>
+                    <td class="right">18°C</td>
+                    <td class="center">70%</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Thursday</strong></td>
+                    <td class="center">⛅ Partly Sunny</td>
+                    <td class="right">29°C</td>
+                    <td class="right">19°C</td>
+                    <td class="center">65%</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Friday</strong></td>
+                    <td class="center">☁️ Mostly Cloudy</td>
+                    <td class="right">26°C</td>
+                    <td class="right">21°C</td>
+                    <td class="center">60%</td>
+                </tr>
+            </tbody>
+        </table>
+    </fieldset>
+
+    <!-- More Details Section -->
+    <fieldset id="More">
+        <legend class="left">More Details</legend>
+        <table border="1" cellpadding="8" cellspacing="0" width="100%" class="center">
+            <thead>
+                <tr>
+                    <th class="left">Weather Metric</th>
+                    <th class="right">Current Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="left"><strong>Feels Like</strong></td>
+                    <td class="right">25°C</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Wind Speed</strong></td>
+                    <td class="right">5 mph (Northeast)</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>UV Index</strong></td>
+                    <td class="right">3 (Moderate)</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Precipitation</strong></td>
+                    <td class="right">0% (0 mm)</td>
+                </tr>
+                <tr>
+                    <td class="left"><strong>Cloud Cover</strong></td>
+                    <td class="right">Clear & Sunny</td>
+                </tr>
+            </tbody>
+        </table>
+    </fieldset>
+
+</body>
+
+</html>
