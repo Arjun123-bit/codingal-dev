@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flip The Adventure</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+
+.timing-card {
+    max-width: 650px;
+    border: 3px solid #398b32;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.timing-card .card-header {
+    background: linear-gradient(to right, #087f23, #a4d65e);
+    color: white;
+    padding: 25px;
+}
+
+.timing-card .card-header h2 {
+    font-family: cursive;
+    font-weight: bold;
+}
+
+.timing-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 16px 10px;
+    border-bottom: 2px dashed #b5d6a5;
+    color: #315b29;
+}
+
+.timing-item strong {
+    color: #087f23;
+}
+
+.timing-card .card-footer {
+    background-color: #e7f5df;
+    color: #526b43;
+    padding: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 576px) {
+    .timing-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+        #pass {
+            background-image: linear-gradient(to bottom, green, yellow, red );
+        }
+        section {
+            margin-top: 25px;
+        }
+        
+
+
+        button :hover {
+            transform: scale(1.25);
+        }
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f1f8e9;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background-image: linear-gradient(to right, #087f23, #a4d65e);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            font-family: cursive;
+            color: white;
+            margin: 0;
+            font-size: 32px;
+        }
+
+        /* NAVIGATION */
+        nav a {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: gold;
+            text-decoration: none;
+        }
+
+        /* INTRO SECTION */
+        #chall {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        #chall h1 {
+            color: green;
+            font-weight: bold;
+        }
+
+        #chall p {
+            font-size: 20px;
+            color: #405b32;
+        }
+
+        /* ABBR TOOLTIP */
+        abbr[title] {
+            text-decoration: underline dotted;
+            cursor: help;
+            position: relative;
+        }
+
+        /* CUSTOM TOOLTIP */
+        abbr[title]:hover::after {
+            content: attr(title);
+            position: absolute;
+            top: 110%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #263b20;
+            color: white;
+            padding: 12px;
+            width: 280px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: normal;
+            text-decoration: none;
+            z-index: 100;
+        }
+
+        /* MOBILE */
+        @media (max-width: 576px) {
+            header h1 {
+                text-align: center;
+                margin-bottom: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                font-size: 15px;
+                padding: 7px;
+            }
+
+            #chall {
+                padding: 45px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+   
+    <header>
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-5">
+                    <h1>Wild Trail Park</h1>
+                </div>
+
+                <div class="col-md-7">
+                    <nav class="d-flex justify-content-md-end justify-content-center flex-wrap">
+
+                        <a href="#chall">Challenges</a>
+                        <a href="#pass">Passes</a>
+                        <a href="#safe">Safety</a>
+                        <a href="#time">Timings</a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <center>
+        <section class="container">
+
+            <h1 class="display-4">
+                <abbr
+                    title="A group of challenges that see if you can handle high and scary positions. The question is CAN YOU?">
+                    Adventure Park Challenge
+                </abbr>
+            </h1>
+
+            <p>
+                Explore exciting rides, conquer four adventure levels
+                and make unforgettable memories!
+            </p>
+
+        </section>
+        <br>
+        <br>
+        <section id="chall">
+            <h1>Choose Your Adventure level</h1>
+            <div id="levels">
+                <button class="btn btn-danger w-100"><h1 class="display-1">Extreme Explorer</h1></button>
+                <button class="btn btn-warning w-100">
+                    <h1 class="display-2">trill seeker</h1>
+                </button>
+                <button class="btn btn-info w-100">
+                    <h1 class="display-3">trailer</h1>
+                </button>
+                <button class="btn btn-success w-100">
+                    <h1 class="display-4">brave Junior</h1>
+                </button>
+            </div>
+            <br>
+            <br>
+
+        </section>
+        <section id="pass" style="padding: 19px;">
+            <h1>Visitor passes:</h1>
+            <section class="card" style="max-width: 320px; border-left: 10px solid #a4d65e;">
+                <div class="card-body">
+                    <h4 class="card-title">Junior pass</h4>
+                    <p class="card-text">for younger and shorter explorers</p>
+                    <h2 style="font-weight: bold; color: gray;">AED 30</h2>
+                </div>
+                <section class="card" style="max-width: 320px; border-left: 10px solid yellow;">
+                    <div class="card-body">
+                        <h4 class="card-title">adventure pass</h4>
+                        <p class="card-text">Most rides playable, but bit to short for or scared for the other rides.</p>
+                        <h2 style="font-weight: bold; color: gray;">AED 60</h2>
+                    </div>
+                    <section class="card" style="max-width: 320px; border-left: 10px solid red;">
+                        <div class="card-body">
+                            <h4 class="card-title">Extreme Pass</h4>
+                            <p class="card-text">War general energy and all rides avaliable, beat them all.</p>
+                            <h2 style="font-weight: bold; color: gray;">AED 100</h2>
+                        </div>
+                
+                
+            </section>
+
+        </section>
+    </center>
+    <section id="safe">
+        <table>
+            <tr>
+                <td>
+                    <section class="card" style="max-width: 320px; border: 10px solid #a4d65e;">
+                        <div class="card-body">
+                            <h1 class="card-title">Rides Directory</h1>
+                            <h3>Skyline Zipline</h3>
+                            <p class="card-text">Glide above the forests on a suspend cable, be caeefull this is enemy terrritory!</p>
+                            <h2 style="font-weight: bold; color: blue;">Explorer Rides</h2>
+                            <p>read more at the park....</p>
+                        </div>
+                    </section>
+                </td>
+                <td>
+                    <section class="card" style="max-width: 320px; border: 10px solid #a4d65e;">
+                        <div class="card-body">
+                            <h1 class="card-title">Rides safety and <command></h1>
+                            <h3>Rules:</h3>
+                            <p class="card-text">Visit the <mark style="background-color: yellow;">First aid Station</mark> if you need help. <br> <br>
+                            wear protective equipment in all marked Areas. <br> <br>
+                            Commands: <br> "READY": Prepare for the ride <br>
+                            "go" Begin when instructed <br>
+                            "stop": cease whatever you are doing. <br>
+                            <br>
+                            These rules are designed to keep you safe!
+
+                            </p>
+                            <h2 style="font-weight: bold; color: red;">💊Do Not Ignore Safety!</h2>
+                        </div>
+                    </section>
+                </td>
+            </tr>
+        </table>
+    </section>
+    <section id="time" style="background-color: lightseagreen;">
+        <h1> Daily Adventure Schedule:</h1>
+        
+        <section id="time" class="container my-5">
+        
+            <div class="card shadow-lg mx-auto timing-card">
+        
+                <div class="card-header text-center">
+                    <h2>⏰ Park Timings</h2>
+                    <p class="mb-0">Plan your adventure!</p>
+                </div>
+        
+                <div class="card-body">
+        
+                    <div class="timing-item">
+                        <span>🌞 Park Opening</span>
+                        <strong>9:00 AM</strong>
+                    </div>
+        
+                    <div class="timing-item">
+                        <span>🎢 Adventure Rides Begin</span>
+                        <strong>9:30 AM</strong>
+                    </div>
+        
+                    <div class="timing-item">
+                        <span>🍔 Lunch Break</span>
+                        <strong>1:00 PM - 2:00 PM</strong>
+                    </div>
+        
+                    <div class="timing-item">
+                        <span>🧗 Extreme Challenges</span>
+                        <strong>2:00 PM - 5:00 PM</strong>
+                    </div>
+        
+                    <div class="timing-item">
+                        <span>🎡 Last Ride Entry</span>
+                        <strong>5:30 PM</strong>
+                    </div>
+        
+                    <div class="timing-item">
+                        <span>🌙 Park Closing</span>
+                        <strong>6:00 PM</strong>
+                    </div>
+        
+                </div>
+        
+                <div class="card-footer text-center">
+                    <strong>⚠️ Timings may change during holidays and special events.</strong>
+                </div>
+        
+            </div>
+        
+        </section>
+        
+    </section>
+    <blockquote style="background-color: #398b32;">
+        <center>
+            <h3><q>Adventure Begins where your comfort zone ends</q></h3>
+        </center>
+    </blockquote>
+
+</body>
+
+</html>
